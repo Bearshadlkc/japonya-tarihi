@@ -17,7 +17,7 @@ Japonya'nın Jōmon'dan Reiwa'ya uzanan 18 dönemini anlatan etkileşimli, iki d
 
 ## Nasıl çalıştırılır?
 
-Kurulum gerekmez: `index.html` dosyasını tarayıcıda açmak yeterli. Harita dosyanın içine gömülüdür; portre fotoğrafları ve yazı tipleri için internet gerekir.
+Kurulum gerekmez: `index.html` dosyasını tarayıcıda açmak yeterli. Harita verisi ve kod `js/`, görseller `img/` klasöründedir; portre fotoğrafları ve yazı tipleri için internet gerekir.
 
 ## Kaynaklar
 
