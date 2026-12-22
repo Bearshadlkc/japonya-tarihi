@@ -2,7 +2,7 @@
 
 Japonya'nın Jōmon'dan Reiwa'ya uzanan 18 dönemini anlatan etkileşimli, iki dilli (Türkçe / İngilizce) bir tarih haritası.
 
-**Canlı site / Live site:** https://bearshadlkc.github.io/japonya-tarihi/
+**Canlı site / Live site:** https://japonyatarihi.com/
 
 ![Ana ekran](onizleme.jpg)
 
